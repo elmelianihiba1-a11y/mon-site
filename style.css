@@ -1,0 +1,59 @@
+/* Style global */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff9eb5, #ffc0cb);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Conteneur principal */
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    width: 350px;
+    box-shadow: 0 10px 25px rgba(255, 105, 135, 0.3);
+}
+
+/* Titre */
+h1 {
+    color: #e75480;
+    margin-bottom: 15px;
+}
+
+/* Texte */
+p {
+    color: #555;
+    font-size: 16px;
+}
+
+/* Bouton */
+button {
+    background-color: #ff4d88;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 15px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Hover bouton */
+button:hover {
+    background-color: #e6005c;
+    transform: scale(1.05);
+}
+
+/* Message affiché */
+#message {
+    margin-top: 15px;
+    color: #ff4d88;
+    font-weight: bold;
+}
